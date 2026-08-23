@@ -1,0 +1,42 @@
+# Python / Flask ignore rules
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+*.manifest
+
+# Virtual Environments
+venv/
+env/
+ENV/
+.env
+
+# IDE and OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Flask session / cache
+instance/
+.webassets-cache
+
+.vercel
